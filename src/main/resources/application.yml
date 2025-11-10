@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: SpringAI
+  ai:
+    chat:
+      client:
+        enabled: true
+
+#sever port
+server:
+  port: 8080
+
